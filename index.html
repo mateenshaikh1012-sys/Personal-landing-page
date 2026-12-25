@@ -1,0 +1,104 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Webpage</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #eaf2f8;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+
+        header {
+            background: #243b55;
+            color: white;
+            padding: 40px 20px;
+        }
+
+        .container {
+            background: white;
+            max-width: 600px;
+            margin: 30px auto;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px #0002;
+        }
+
+        h2 {
+            color: #243b55;
+        }
+
+        p {
+            color: #444;
+            line-height: 1.6;
+        }
+
+        button {
+            background: #243b55;
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #426b91;
+        }
+
+        footer {
+            padding: 15px;
+            color: #555;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                margin: 20px;
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Hello, I'm Your Name 👋</h1>
+        <p>Welcome to my personal webpage!</p>
+    </header>
+
+    <div class="container">
+        <h2>About Me</h2>
+        <p>
+            I am a student who loves learning new things
+            and exploring technology. I am interested in
+            web development and improving my skills.
+        </p>
+
+        <h2>My Interests</h2>
+        <p>Web Development | Technology | Creativity | Learning</p>
+
+        <h2>Contact Me</h2>
+        <p>Email: mateen@gmail.com</p>
+
+        <button onclick="showMessage()">Click Me</button>
+    </div>
+
+    <footer>
+        <p>© 2026 My Personal Website</p>
+    </footer>
+
+    <script>
+        function showMessage() {
+            alert("Thank you for visiting my webpage!");
+        }
+    </script>
+
+</body>
+</html>
